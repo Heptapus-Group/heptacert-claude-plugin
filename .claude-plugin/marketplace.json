@@ -1,0 +1,8 @@
+{
+  "name": "heptacert",
+  "owner": { "name": "Samet Ünsal", "url": "https://heptacert.com" },
+  "description": "The HeptaCert plugin for Claude.",
+  "plugins": [
+    { "name": "heptacert", "source": "./", "description": "Run your HeptaCert events from a conversation." }
+  ]
+}

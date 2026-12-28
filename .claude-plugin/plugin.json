@@ -1,0 +1,14 @@
+{
+  "name": "heptacert",
+  "displayName": "HeptaCert",
+  "version": "1.0.0",
+  "description": "Run your HeptaCert events from a conversation: registrations, check-in, certificates, e-mails, surveys and reports.",
+  "author": {
+    "name": "Samet Ünsal",
+    "url": "https://heptacert.com"
+  },
+  "homepage": "https://docs.heptacert.com/integrations/mcp-agent",
+  "license": "SEE LICENSE IN LICENSE",
+  "privacyPolicyUrl": "https://heptacert.com/gizlilik",
+  "keywords": ["events", "certificates", "attendees", "check-in"]
+}

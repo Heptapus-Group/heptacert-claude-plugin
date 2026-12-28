@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "heptacert": {
+      "type": "http",
+      "url": "https://heptacert.com/mcp"
+    }
+  }
+}
